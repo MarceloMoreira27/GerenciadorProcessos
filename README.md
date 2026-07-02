@@ -10,6 +10,15 @@ Sistema desenvolvido para o Projeto Integrador com foco no gerenciamento e rastr
 
 ---
 
+### 📋 Funcionalidades do Sistema (Requisitos)
+
+* **RF01 - Cadastro e Autenticação de Usuários:** O sistema deve permitir o cadastro de usuários contendo nome, e-mail, senha e cargo técnico (Técnico, Projetista ou Ferramenteiro).
+* **RF02 - Gerenciamento de Ordens de Serviço:** O sistema deve permitir a abertura e o controle de Ordens com número identificador único, nome do projeto, data de início e status do processo.
+* **RF03 - Vinculação de Operações Técnicas:** O sistema deve permitir cadastrar múltiplas operações (etapas de fabricação) amarradas diretamente a uma Ordem de Serviço principal.
+* **RF04 - Exclusão em Cascata (ON DELETE CASCADE):** Caso uma Ordem de Serviço seja deletada, o sistema deve remover automaticamente todas as operações vinculadas a ela no banco de dados.
+* 
+---
+
 ### 🛠️ Tecnologias Aplicadas
 * **Linguagem:** Java (Java SE)
 * **Interface Gráfica:** Java Swing (JFrame, JTable, JTextField)
